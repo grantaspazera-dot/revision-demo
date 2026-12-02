@@ -8,3 +8,6 @@
 - Poraštė: nebeteigia „niekas nesiunčiama“ (netiesa nuo 2026-11-27 sekimo).
 - Atsarginė kopija prieš pakeitimus: /workspace/demo-revision/BACKUP-repo-pries-komercini-2026-12-02/
 - Atšaukimas: git revert šio commit.
+
+## 0 žingsnis (Pradžia) perdarytas (2026-12-02)
+3 klausimai su atsakymais → 10 dažnų problemų su sprendimais ir 6 sprendimų grupės → 3 „Pavyzdinio atvejo“ kortelės (be skaičių ir klientų) → 8 DUK → „Ko Jums reikia?“ (Programos nuoma pirma ir paryškinta; mygtukai „Žiūrėti demo →“ ir „Gauti komercinį pasiūlymą“ → #9).
