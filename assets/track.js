@@ -137,7 +137,7 @@
     function clickHref(el) {
       if (el.tagName === 'A') return el.getAttribute('href') || '';
       var go = el.getAttribute('data-go');
-      if (go != null && go !== '') return '#' + go;
+      if (go != null && go !== '') return '/#' + go; /* backend priima tik / arba http(s) */
       return '';
     }
 
@@ -149,6 +149,11 @@
       if (text.length > 120) text = text.slice(0, 120);
       return text;
     }
+
+    /* Žingsnių ir formos įvykiai iš demo.js (naudoja tą patį 'click' tipą, backend nekeičiamas). */
+    window.revTrack = function (href, text) {
+      guard(function () { send('click', { click_href: String(href || ''), click_text: String(text || '').slice(0, 120) }); });
+    };
 
     document.addEventListener('click', function (e) {
       guard(function () {

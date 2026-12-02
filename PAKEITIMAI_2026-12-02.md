@@ -1,0 +1,10 @@
+# Demo v5: trumpas kainos pavyzdys + 9 žingsnis „Gauti komercinį pasiūlymą“ (NEDIEGTA)
+
+Šaka `feature/komercinis-pasiulymas` (tik vietinė, nepush'inta). `main` ir demo.revision.lt nekeisti.
+
+- 8 žingsnis: be skaičiuoklių ir atvirų kainų lentelių; du orientaciniai pavyzdžiai (1 600 € + transportas; 260 €), mygtukas „Gauti komercinį pasiūlymą“.
+- 9 žingsnis (naujas): klausimai su pasirinkimo mygtukais + kontaktas. POST `https://os.revision.lt/api/public/questionnaire` (esamas REVISION OS kelias; laiškas grantas@revision.lt per Gmail, jei OS Gmail prijungtas).
+- track.js: `window.revTrack` (žingsnių ir formos įvykiai kaip `click`), `data-go` href dabar `/#N` (backend anksčiau atmesdavo `#N`).
+- Poraštė: nebeteigia „niekas nesiunčiama“ (netiesa nuo 2026-11-27 sekimo).
+- Atsarginė kopija prieš pakeitimus: /workspace/demo-revision/BACKUP-repo-pries-komercini-2026-12-02/
+- Atšaukimas: git revert šio commit.
