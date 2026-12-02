@@ -14,3 +14,6 @@
 
 ## 0 žingsnis: 1–3 problemų sarkazmas (2026-12-02)
 1–3 problemos perrašytos pagal Granto tekstą (Šerloko Holmsas, kaltojo paieška, užkalbino ir nepasižymėjo). Sprendimų grupės tos pačios.
+
+## 9 žingsnis: privalomas tik el. paštas (2026-12-02)
+Formoje privalomas tik teisingas el. paštas. Vardas, įmonė ir 1 klausimas nebūtini. Jei tušti, į OS siunčiama „(nenurodyta)“, nes backend vis dar reikalauja vardo ir įmonės (backend nekeistas).
