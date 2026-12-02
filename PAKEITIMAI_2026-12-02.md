@@ -11,3 +11,6 @@
 
 ## 0 žingsnis (Pradžia) perdarytas (2026-12-02)
 3 klausimai su atsakymais → 10 dažnų problemų su sprendimais ir 6 sprendimų grupės → 3 „Pavyzdinio atvejo“ kortelės (be skaičių ir klientų) → 8 DUK → „Ko Jums reikia?“ (Programos nuoma pirma ir paryškinta; mygtukai „Žiūrėti demo →“ ir „Gauti komercinį pasiūlymą“ → #9).
+
+## 0 žingsnis: 1–3 problemų sarkazmas (2026-12-02)
+1–3 problemos perrašytos pagal Granto tekstą (Šerloko Holmsas, kaltojo paieška, užkalbino ir nepasižymėjo). Sprendimų grupės tos pačios.
